@@ -11,6 +11,7 @@ alternatives_to = [
 ]
 category = "productivity"
 gui = true
+good_to_know = ["starts-with-computer", "reads-other-apps"]
 keywords = ["screenshot", "annotation", "ocr", "color picker", "screen recorder", "scrolling capture"]
 
 [install.windows]
